@@ -1,4 +1,4 @@
-# viral-app
+# viral.app
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,149 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-viral-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://viral.app/
+viral.app provides an operating system for user‑generated content (UGC) marketing, enabling brands to run creator campaigns, track performance across TikTok, Instagram Reels, YouTube Shorts, Facebook Reels and Snapchat Spotlight, and automate payouts in multiple currencies. The platform offers analytics, AI‑driven insights, and compliance tools for global creators.
+
+**Areas:** UGC · Marketing · CreatorEconomy · Analytics · Payments
+
+## viral.app on APIs.io
+
+Everything profiled for viral.app is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/viral-app/](https://apis.io/providers/viral-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (20)
+
+- [viral.app Account Analytics API](https://apis.io/apis/viral-app/viral-app-account-analytics-api/) — Analytics for tracked accounts
+- [viral.app Ads API](https://apis.io/apis/viral-app/viral-app-ads-api/) — List the ads running on the organization's connected ad accounts with their daily delivery; create TikTok Spark Ads and Meta partnership ads from creator…
+- [viral.app Briefs API](https://apis.io/apis/viral-app/viral-app-briefs-api/) — The briefs creators read: instructions written as markdown or TipTap JSON (read back as both), ordered sample videos, and who reads each brief — the…
+- [viral.app Chat API](https://apis.io/apis/viral-app/viral-app-chat-api/) — Brand ↔ creator conversations: direct threads and group chats, messages with attachments, read state, and broadcasts to many creators at once.
+- [viral.app Creator Hub Analytics API](https://apis.io/apis/viral-app/viral-app-creator-hub-analytics-api/) — Creator Hub overview KPIs, activity, and leaderboards
+- [viral.app Creator Insights API](https://apis.io/apis/viral-app/viral-app-creator-insights-api/) — The private numbers only an account's owner sees in TikTok, Instagram or YouTube Studio, shared by creators who connected their account in viral.app: reach,…
+- [viral.app Creators API](https://apis.io/apis/viral-app/viral-app-creators-api/) — Creator and campaign management
+- [viral.app General Analytics API](https://apis.io/apis/viral-app/viral-app-general-analytics-api/) — General analytics and overview
+- [viral.app Integrations API](https://apis.io/apis/viral-app/viral-app-integrations-api/) — Third-party integrations
+- [viral.app Live Data API](https://apis.io/apis/viral-app/viral-app-live-data-api/) — Optional `/live/*` endpoints for one-off fresh upstream account, video, comment and search lookups on TikTok, Instagram, YouTube, Facebook and Snapchat. You…
+- [viral.app Organizations API](https://apis.io/apis/viral-app/viral-app-organizations-api/) — Subscription, plan usage, and other organization-level settings
+- [viral.app Payouts API](https://apis.io/apis/viral-app/viral-app-payouts-api/) — Performance-based creator payouts
+- [viral.app Products API](https://apis.io/apis/viral-app/viral-app-products-api/) — The apps, sites or brands the organization sells (formerly projects). A product id is also a tag id
+- [viral.app Tag Workflows API](https://apis.io/apis/viral-app/viral-app-tag-workflows-api/) — Rules that tag videos automatically — metric conditions or AI, previewed, run over existing videos, and applied to every new video as it syncs
+- [viral.app Tags API](https://apis.io/apis/viral-app/viral-app-tags-api/) — Organization tags and the assignments that put them on accounts and videos
+- [viral.app Track Accounts API](https://apis.io/apis/viral-app/viral-app-track-accounts-api/) — Manage and monitor tracked accounts
+- [viral.app Track Individual Videos API](https://apis.io/apis/viral-app/viral-app-track-individual-videos-api/) — Manage and monitor individual tracked videos
+- [viral.app Video Analytics API](https://apis.io/apis/viral-app/viral-app-video-analytics-api/) — Analytics for tracked videos
+- [viral.app Viral Video Library API](https://apis.io/apis/viral-app/viral-app-viral-video-library-api/) — Browse and inspect viral video library research endpoints
+- [viral.app Webhook Events API](https://apis.io/apis/viral-app/viral-app-webhook-events-api/) — The events viral.app sends to your webhook endpoints: a signed `POST` with the event as JSON (`id`, `type`, `timestamp`, `organizationId`, `externalId`,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Viral App Webhooks](https://apis.io/asyncapis/viral-app/viral-app-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [viral.app Agentic Access](https://apis.io/agentic-access/viral-app/viral-app-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Viral App Context](https://apis.io/jsonld/viral-app/viral-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [viral.app API Rules](https://apis.io/rules/viral-app/viral-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [viral.app Authentication](https://apis.io/security/viral-app/viral-app-authentication/)
+- [viral.app Domain Security](https://apis.io/security/viral-app/viral-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [viral.app Plans Pricing](https://apis.io/plans/viral-app/viral-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://viral.app/)
+- [Documentation](https://viral.app/docs)
+- [Getting started](https://viral.app/docs/creators)
+- [API reference](https://viral.app/llms.txt)
+- [Pricing](https://viral.app/pricing)
+- [Support](https://viral.app/support)
+- [Changelog](https://viral.app/changelog)
+- [Blog](https://viral.app/blog)
+- [Terms of service](https://viral.app/legal/terms)
+- [Privacy policy](https://viral.app/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.8** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 69.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 51.5 |
+
+**Agent readiness 59.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.0** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/viral-app/](https://apis.io/providers/viral-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for viral.app: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/viral-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
